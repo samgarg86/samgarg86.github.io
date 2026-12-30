@@ -1,0 +1,34 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg — Senior Front-End Developer",
+  "headline": "Senior Front-End Developer — React/Next.js E-Commerce",
+  "summary": [
+    {
+      "p": "Senior front-end developer with 15+ years building production React/Next.js and Vue/Nuxt e-commerce front-ends, including global storefronts for Vans, The North Face and PUMA, and the front-end for Bestseller's 19 brands across 70 countries."
+    },
+    {
+      "p": "Strong background in headless CMS integrations (Contentful, Amplience) and in content models that are simple enough for authors and powerful enough for marketing. I write clean, well-tested, maintainable UI code. I use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships."
+    },
+    {
+      "p": "Outside of client work I build and maintain my own Nuxt 3 site end-to-end (<a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">saltylens.art</a>) - front-end, marketing pages, SEO and deployment. Also been experimenting with Shopify's headless Hydrogen framework as a personal learning project."
+    }
+  ],
+  "skills": [
+    "React | Next",
+    "VueJS | Nuxt",
+    "E-Commerce",
+    "Contentful CMS",
+    "Amplience CMS",
+    "Restful APIs",
+    "SEO"
+  ],
+  "cover": {
+    "greeting": "Outmatic hiring team",
+    "subject": "Senior Frontend Developer (React.js + Next.js)",
+    "paragraphs": [
+      "I'm applying for the Senior Frontend Developer role. I have 15+ years building e-commerce front-ends, with React/Next.js and Vue/Nuxt in production, from Bestseller's 19 brands across 70 countries to global storefronts for Vans, The North Face and PUMA at Astound Digital.",
+      "I've integrated headless CMS platforms (Contentful, Amplience) with React front-ends, which is close to the component-and-content workflow you run in Builder.io, and I build and maintain my own Nuxt 3 site end-to-end, including SEO and deployment. Builder.io and Supabase would be new to me in production; the underlying patterns (reusable component libraries, headless content, API-backed data) are not.",
+      "I'd be glad to talk through the role on an interview call."
+    ]
+  }
+}

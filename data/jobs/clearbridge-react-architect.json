@@ -1,0 +1,46 @@
+{
+  "extends": "technical-architect",
+  "title": "Sam Garg — Front-End React Architect",
+  "headline": "Front-End React Architect — Next.js, Headless CMS &amp; Commerce",
+  "summary": [
+    {
+      "p": "15+ years as an architect and hands-on developer on e-commerce projects for brands like Vans, The North Face, PUMA and Citizen Watches, with React/Next.js front-ends integrated with commerce platforms and headless CMS (Contentful, Amplience) via APIs."
+    },
+    {
+      "h": "Architecture"
+    },
+    {
+      "p": "I own the architecture conversation with stakeholders and stay in the code. As Technical Architect at Citizen Watches and Astound Digital, I designed how the React front-end, Salesforce Commerce Cloud and the CMS fit together."
+    },
+    {
+      "h": "CMS Content Modelling"
+    },
+    {
+      "p": "Content models powerful enough for what marketing needs, simple enough that authors don't need a manual. Feature-rich under the hood, intuitive on the surface."
+    },
+    {
+      "h": "Hands-on Delivery"
+    },
+    {
+      "p": "I still write, review and ship code myself. I use Claude Code and sub-agents to move fast, review, test and enforce standards across codebases."
+    }
+  ],
+  "skills": [
+    "React | Next",
+    "Headless/Composable Commerce",
+    "Contentful CMS",
+    "Amplience CMS",
+    "Salesforce Commerce Cloud",
+    "Content Management Systems",
+    "Restful APIs"
+  ],
+  "cover": {
+    "greeting": "Clearbridge team",
+    "subject": "Front-End React Architect (7-month contract)",
+    "paragraphs": [
+      "I'm applying for the Front-End React Architect contract on the large CMS implementation. I'm an architect who still writes code: 15+ years on e-commerce projects, most recently as Technical Architect at Citizen Watches, where I helped lay out the integration between a React front-end, Salesforce Commerce Cloud and Contentful and designed the content models.",
+      "At Astound Digital I did similar work for brands including Columbia Sportswear and Timberland, working with clients across several projects, and I have training in both Contentful and Amplience.",
+      "My commerce-platform experience is Salesforce Commerce Cloud rather than BigCommerce, and I've worked with Contentful and Amplience rather than Bloomreach. The integration patterns carry over, and I'm happy to go through the details on a call."
+    ]
+  }
+}

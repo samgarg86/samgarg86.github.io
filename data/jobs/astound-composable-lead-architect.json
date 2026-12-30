@@ -1,0 +1,48 @@
+{
+  "extends": "technical-architect",
+  "title": "Sam Garg — Composable & Headless Commerce Architect",
+  "headline": "Composable &amp; Headless Commerce Architect — React/Next.js, SFCC, Contentful, Amplience",
+  "summary": [
+    {
+      "p": "15+ years as an architect and hands-on developer on e-commerce projects for brands like Vans, The North Face, PUMA, Columbia, Zermatt Matterhorn Tourism and Citizen Watches, across commerce platforms, headless CMS (Contentful, Amplience) and React/Vue front-ends talking to them via APIs."
+    },
+    {
+      "h": "Composable Strategy"
+    },
+    {
+      "p": "I help clients judge whether composable is worth it for their size and budget before building it: where content and images should live (CMS, commerce platform or a DAM), what belongs in a headless CMS versus the commerce platform, and what a React/Next.js layer costs to build and maintain."
+    },
+    {
+      "h": "Headless CMS &amp; Content Modelling"
+    },
+    {
+      "p": "I design content models in Contentful and Amplience that are powerful enough for marketing and simple enough that authors don't need a manual."
+    },
+    {
+      "h": "Hands-on Delivery"
+    },
+    {
+      "p": "I still write, review and ship code myself. I use Claude Code and sub-agents to move fast, review, test and enforce standards across codebases, and I personally verify what ships to production: architecture decisions, performance impact and coding standards."
+    }
+  ],
+  "skills": [
+    "React | Next",
+    "Composable/Headless Commerce",
+    "Salesforce Commerce Cloud",
+    "PWA Kit",
+    "Contentful CMS",
+    "Amplience CMS",
+    "VueJS | Nuxt",
+    "Restful APIs",
+    "E-Commerce"
+  ],
+  "cover": {
+    "greeting": "Astound hiring team",
+    "subject": "Composable &amp; Headless Commerce Lead Architect",
+    "paragraphs": [
+      "I'm applying for the Composable &amp; Headless Commerce Lead Architect role. I worked at Astound Digital as Technical Architect and CMS tech lead, so I know how the company delivers composable projects, and I'd like to work with the team again.",
+      "At Astound I architected composable e-commerce solutions across React/Vue, Salesforce Commerce Cloud and enterprise CMS platforms for brands including Columbia Sportswear, Timberland and Zermatt Matterhorn Tourism, designed CMS content models on several projects, and contributed to an SFCC accelerator built with React PWA Kit. More recently, at Citizen Watches, I laid out the integration between the React front-end, SFCC and Contentful.",
+      "On the AI side, I built the AI chat interface and calendar views for Generous's agentic gifting platform and use Claude Code day to day. I'd be glad to talk through the role and how I could help."
+    ]
+  }
+}

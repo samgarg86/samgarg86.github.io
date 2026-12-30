@@ -1,0 +1,123 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Senior Frontend Engineer (Vue.js / Nuxt.js)",
+  "headline": "Senior Frontend Engineer \u2014 Vue.js / Nuxt.js, TypeScript, Front-End Architecture",
+  "summary": [
+    {
+      "p": "Senior frontend engineer with 15+ years building production Vue.js/Nuxt and React/Next.js applications, from large e-commerce storefronts to product web apps. Used to owning front-end architecture, component quality and performance for global brands such as Citizen Watches, Vans, The North Face, PUMA and Zermatt Matterhorn Tourism."
+    },
+    {
+      "p": "I use Claude Code and sub-agents to move fast and review every diff myself before it ships. I also build and maintain my own Nuxt 3 site (<a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">saltylens.art</a>)."
+    }
+  ],
+  "skills": [
+    "Vue.js | Nuxt",
+    "JavaScript | TypeScript",
+    "React | Next.js",
+    "REST APIs",
+    "Front-end architecture",
+    "Headless CMS | Contentful",
+    "AI-assisted development (Claude Code)"
+  ],
+  "cover": {
+    "greeting": "Lungelo",
+    "subject": "Senior Frontend Engineer (Vue.js / Nuxt.js), 12-month freelance",
+    "paragraphs": [
+      "I'd like to be considered for the Vue.js / Nuxt.js freelance roles you have open (the Barcelona software client and the digital products / SaaS one). Senior frontend contractor, 15+ years, Vue/Nuxt and React in production.",
+      "At Astound Digital I built Vue and React storefronts for brands like Vans, The North Face and PUMA, and at Citizen Watches I architected the front end of citizenwatch.com. I also run my own Nuxt 3 site (saltylens.art) and use Claude Code day to day, reviewing every diff myself.",
+      "I'm in Lisbon, work on a B2B basis and can start immediately. CV attached; happy to jump on a call."
+    ]
+  },
+  "experience": [
+    {
+      "company": "Citizen Watches",
+      "role": "Front-End Technical Architect",
+      "bullets": [
+        "Architected the front end of <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> in React (PWA Kit), integrated with Salesforce Commerce Cloud (SFCC) and Contentful CMS.",
+        "Laid out the foundations of the integration between the React front end, SFCC and Contentful, and designed the CMS schema and content models."
+      ]
+    },
+    {
+      "company": "Generous",
+      "role": "Front End Engineer",
+      "bullets": [
+        "Built the front end for an AI-assisted agentic gifting platform and helped shape its front-end architecture.",
+        "Shipped the AI chat interface, calendar views and new features using AI-assisted ('vibe coding') workflows to move fast."
+      ]
+    },
+    {
+      "company": "Astound Digital",
+      "url": "https://astoundcommerce.com",
+      "role": "Technical Architect | Front-End Lead (Vue, React)",
+      "bullets": [
+        "Technical Architect and hands-on developer on composable commerce projects: Columbia Sportswear (React PWA Kit + Contentful + SFCC), Timberland (Vue/Nuxt 3 + CoreMedia + SFCC) and Zermatt Matterhorn Tourism (Vue/Nuxt 3 + Amplience + SFCC).",
+        "Front-end lead for Vans and The North Face (Vue.js head, headless CoreMedia CMS, SFCC) and Life Fitness (CoreMedia + SFCC); earlier built and supported global storefronts for PUMA, Nixon and Columbia Sportswear.",
+        "Built and implemented CMS content models and schemas for e-commerce content across several projects (Contentful, Amplience, CoreMedia).",
+        "Contributed to an SFCC accelerator built with React PWA Kit and an Agnostic storefront using Vue."
+      ]
+    },
+    {
+      "company": "Bestseller",
+      "url": "http://bestseller.com",
+      "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Delivered front-end for 19 brands (including Jack &amp; Jones, Vero Moda, Only) across 3,000+ stores in 70 countries, on Salesforce Commerce Cloud (Demandware).",
+        "Led the Vero Moda website redesign and contributed to &quot;Next Generation User Journey&quot;, a full front-end rebuild of all brand sites using modern web components and TDD."
+      ]
+    },
+    {
+      "company": "DigitasLBi (Lostboys)",
+      "url": "http://www.digitaslbi.com/nl/",
+      "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Led front-end development for UK/EU retail clients (SCS, Vertu Global, Scotch &amp; Soda) in a fast-paced agency environment.",
+        "Built promotional campaigns for SCS that drove up to 400% sales growth over Christmas/New Year 2015."
+      ]
+    },
+    {
+      "company": "Funda",
+      "url": "http://www.funda.nl/",
+      "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built HTML5, CSS and JS mobile web-views used across different apps and devices, for the largest online real estate company in the Netherlands (funda.nl, ~8M hits/day).",
+        "Developed and maintained the mobile website m.funda.nl."
+      ]
+    },
+    {
+      "company": "NineMSN (Microsoft MSN / Channel 9)",
+      "url": "http://ninemsn.com.au",
+      "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+      "bullets": [
+        "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, the leading news portal of Australia, working in scrum teams.",
+        "Built online marketing campaigns for several NineMSN clients and the London Olympics 2012 Gamification Campaign, where users scored points by sharing articles and earned badges.",
+        "Organised company-wide Hack Days (Hackathons) for 100+ developers, designers and data analysts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Salesforce Certified B2C Commerce Developer",
+      "org": "Salesforce"
+    },
+    {
+      "title": "CoreMedia Certified Front End Developer",
+      "org": "CoreMedia"
+    },
+    {
+      "title": "Contentful CMS Developer and Content Modeling Course",
+      "org": "Contentful"
+    },
+    {
+      "title": "Amplience Partner Foundations and FE Developer Training",
+      "org": "Amplience"
+    },
+    {
+      "title": "Bachelor of Engineering, Software",
+      "org": "University of Technology, Sydney"
+    },
+    {
+      "title": "Agile Project Management",
+      "org": "Agile Australia"
+    }
+  ]
+}

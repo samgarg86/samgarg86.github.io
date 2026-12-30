@@ -1,0 +1,124 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Senior Web Engineer",
+  "headline": "Senior Web Engineer \u2014 TypeScript, React / Next.js, Front-End Architecture",
+  "summary": [
+    {
+      "p": "Senior web engineer with 15+ years building and leading large front ends in React, Next.js, TypeScript and Vue for global brands. Owns features end to end: design, build, tests and release."
+    },
+    {
+      "p": "Used to working with product managers, designers and back-end teams, writing tested, maintainable code, and shaping architecture in reviews. I use Claude Code daily and review every diff myself."
+    }
+  ],
+  "skills": [
+    "TypeScript | JavaScript",
+    "React | Next.js",
+    "Vue.js | Nuxt",
+    "Front-end architecture",
+    "REST APIs | SQL Server",
+    "Testing | TDD",
+    "Technical leadership",
+    "AI-assisted development (Claude Code)"
+  ],
+  "experience": [
+    {
+      "company": "Generous",
+      "role": "Front End Engineer",
+      "bullets": [
+        "Built the front end of an agentic gifting platform and helped shape its architecture.",
+        "Shipped the AI chat interface and calendar views, using AI-assisted ('vibe coding') workflows."
+      ]
+    },
+    {
+      "company": "Astound Digital",
+      "url": "https://astoundcommerce.com",
+      "role": "Technical Architect | Front-End Lead (Vue, React)",
+      "bullets": [
+        "Technical Architect and developer on online storefronts for Zermatt Matterhorn Tourism (Vue/Nuxt 3), Timberland (Vue/Nuxt 3) and Columbia Sportswear (React), on Salesforce Commerce Cloud.",
+        "Front-end lead and developer for online shops for Vans, The North Face, PUMA, Nixon, Columbia Sportswear and Life Fitness.",
+        "Set up the content structure in the CMS tools behind these shops (Contentful, Amplience, CoreMedia).",
+        "Contributed to a reusable starter kit for React online shops and a Vue storefront."
+      ]
+    },
+    {
+      "company": "Citizen Watches",
+      "role": "Front-End Technical Architect",
+      "bullets": [
+        "Architected the front end of the online shop <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> in React, connected to Salesforce Commerce Cloud and the Contentful CMS.",
+        "Designed how the pieces fit together, and the CMS content structure."
+      ]
+    },
+    {
+      "company": "Bestseller",
+      "url": "http://bestseller.com",
+      "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built front ends for the online shops of 19 brands (Jack &amp; Jones, Vero Moda, Only), serving 3,000+ stores in 70 countries.",
+        "Led the Vero Moda redesign and a front-end rebuild of all brand sites using web components and TDD (&quot;Next Generation User Journey&quot;)."
+      ]
+    },
+    {
+      "company": "DigitasLBi (Lostboys)",
+      "url": "http://www.digitaslbi.com/nl/",
+      "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others).",
+        "Built promotional campaigns for retail clients that drove up to 400% sales growth over Christmas/New Year 2015."
+      ]
+    },
+    {
+      "company": "Funda",
+      "url": "http://www.funda.nl/",
+      "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built HTML5, CSS and JS mobile web-views for apps and devices at funda.nl, the largest real estate site in the Netherlands (~8M hits/day).",
+        "Built and maintained the mobile site m.funda.nl."
+      ]
+    },
+    {
+      "company": "NineMSN (Microsoft MSN / Channel 9)",
+      "url": "http://ninemsn.com.au",
+      "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+      "bullets": [
+        "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, Australia's leading news portal, in scrum teams.",
+        "Built marketing campaigns, including the London Olympics 2012 gamification campaign (points and badges for sharing articles).",
+        "Organised company-wide Hack Days for 100+ developers, designers and analysts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Salesforce Certified B2C Commerce Developer",
+      "org": "Salesforce"
+    },
+    {
+      "title": "CoreMedia Certified Front End Developer",
+      "org": "CoreMedia"
+    },
+    {
+      "title": "Contentful CMS Developer and Content Modeling Course",
+      "org": "Contentful"
+    },
+    {
+      "title": "Amplience Partner Foundations and FE Developer Training",
+      "org": "Amplience"
+    },
+    {
+      "title": "Bachelor of Engineering, Software",
+      "org": "University of Technology, Sydney"
+    },
+    {
+      "title": "Agile Project Management",
+      "org": "Agile Australia"
+    }
+  ],
+  "cover": {
+    "greeting": "Spotify Subscriptions team",
+    "subject": "Senior Web Engineer, Subscriptions",
+    "paragraphs": [
+      "I'd like to apply for the Senior Web Engineer role in Subscriptions. I'm a senior web engineer with 15+ years in React, Next.js and TypeScript, used to owning a feature from first discussion to production and to working closely with product, design and back-end colleagues.",
+      "Recently I built the front end of an AI-assisted gifting platform at Generous, and before that I led front-end work for global brands at Astound Digital and Bestseller, where I worked in a test-driven way on a shared component library. I care about code that is tested, readable and easy for the next person to change.",
+      "GraphQL, gRPC and PostgreSQL would be new to me in production: my database work was SQL Server, at Funda and NineMSN. I learn new stacks quickly. I'm based in Lisbon, work in the European time zone and have the right to work in Europe. CV attached, happy to talk any time."
+    ]
+  }
+}

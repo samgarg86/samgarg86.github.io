@@ -1,0 +1,124 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Frontend Architect",
+  "headline": "Frontend Architect \u2014 Vue.js, TypeScript, Component Architecture &amp; Performance",
+  "summary": [
+    {
+      "p": "Front-end architect with 15+ years building large Vue.js/Nuxt and React front ends for global brands, including Citizen Watches, Vans, The North Face and Zermatt Matterhorn Tourism. Owns front-end architecture, standards and performance, and leads front-end teams."
+    },
+    {
+      "p": "Used to modular, component-based front ends (web components at Bestseller), integrating CMS and back-end APIs, and guiding developers day to day. I use Claude Code daily and review every diff myself."
+    }
+  ],
+  "skills": [
+    "Front-end architecture",
+    "Vue.js | Nuxt",
+    "React | Next.js",
+    "JavaScript | TypeScript",
+    "Component-based design | Web components",
+    "Performance | Responsive design",
+    "REST APIs | CMS integration",
+    "Technical leadership"
+  ],
+  "experience": [
+    {
+      "company": "Citizen Watches",
+      "role": "Front-End Technical Architect",
+      "bullets": [
+        "Architected the front end of the online shop <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> in React, connected to Salesforce Commerce Cloud and the Contentful CMS.",
+        "Designed how the pieces fit together, and the CMS content structure."
+      ]
+    },
+    {
+      "company": "Astound Digital",
+      "url": "https://astoundcommerce.com",
+      "role": "Technical Architect | Front-End Lead (Vue, React)",
+      "bullets": [
+        "Technical Architect and developer on online storefronts for Zermatt Matterhorn Tourism (Vue/Nuxt 3), Timberland (Vue/Nuxt 3) and Columbia Sportswear (React), on Salesforce Commerce Cloud.",
+        "Front-end lead and developer for online shops for Vans, The North Face, PUMA, Nixon, Columbia Sportswear and Life Fitness.",
+        "Set up the content structure in the CMS tools behind these shops (Contentful, Amplience, CoreMedia).",
+        "Contributed to a reusable starter kit for React online shops and a Vue storefront."
+      ]
+    },
+    {
+      "company": "Bestseller",
+      "url": "http://bestseller.com",
+      "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built front ends for the online shops of 19 brands (Jack &amp; Jones, Vero Moda, Only), serving 3,000+ stores in 70 countries.",
+        "Led the Vero Moda redesign and a front-end rebuild of all brand sites using web components and TDD (&quot;Next Generation User Journey&quot;)."
+      ]
+    },
+    {
+      "company": "Generous",
+      "role": "Front End Engineer",
+      "bullets": [
+        "Built the front end of an agentic gifting platform and helped shape its architecture.",
+        "Shipped the AI chat interface and calendar views, using AI-assisted ('vibe coding') workflows."
+      ]
+    },
+    {
+      "company": "DigitasLBi (Lostboys)",
+      "url": "http://www.digitaslbi.com/nl/",
+      "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others).",
+        "Built promotional campaigns for retail clients that drove up to 400% sales growth over Christmas/New Year 2015."
+      ]
+    },
+    {
+      "company": "Funda",
+      "url": "http://www.funda.nl/",
+      "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built HTML5, CSS and JS mobile web-views for apps and devices at funda.nl, the largest real estate site in the Netherlands (~8M hits/day).",
+        "Built and maintained the mobile site m.funda.nl."
+      ]
+    },
+    {
+      "company": "NineMSN (Microsoft MSN / Channel 9)",
+      "url": "http://ninemsn.com.au",
+      "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+      "bullets": [
+        "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, Australia's leading news portal, in scrum teams.",
+        "Built marketing campaigns, including the London Olympics 2012 gamification campaign (points and badges for sharing articles).",
+        "Organised company-wide Hack Days for 100+ developers, designers and analysts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Salesforce Certified B2C Commerce Developer",
+      "org": "Salesforce"
+    },
+    {
+      "title": "CoreMedia Certified Front End Developer",
+      "org": "CoreMedia"
+    },
+    {
+      "title": "Contentful CMS Developer and Content Modeling Course",
+      "org": "Contentful"
+    },
+    {
+      "title": "Amplience Partner Foundations and FE Developer Training",
+      "org": "Amplience"
+    },
+    {
+      "title": "Bachelor of Engineering, Software",
+      "org": "University of Technology, Sydney"
+    },
+    {
+      "title": "Agile Project Management",
+      "org": "Agile Australia"
+    }
+  ],
+  "cover": {
+    "greeting": "Trax team",
+    "subject": "Frontend Architect",
+    "paragraphs": [
+      "I'd like to be considered for the Frontend Architect role. I'm a front-end architect with 15+ years in Vue and React, used to owning the front-end direction across teams.",
+      "At Citizen Watches I architected the front end of their online shop. At Astound Digital I was technical architect and front-end lead on Vue/Nuxt and React projects for global brands, and at Bestseller I worked on a web-components rebuild of 19 brand sites. A platform rebuild while big customers stay live is a familiar kind of problem: agree the target architecture, then plan the path there in safe steps.",
+      "I'm based in Lisbon, in the UK time zone, and can work in Europe as an employee or contractor. CV attached, happy to talk any time."
+    ]
+  }
+}
