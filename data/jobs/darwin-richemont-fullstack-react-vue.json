@@ -1,0 +1,30 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg — Senior React/Vue Developer",
+  "headline": "Senior React/Vue Developer — E-Commerce, Full-Stack Background",
+  "summary": [
+    {
+      "p": "Senior front-end developer with 15+ years building production React/Next.js and Vue/Nuxt applications, a full-stack background (Funda, NineMSN) and deep e-commerce experience for brands like Vans, The North Face, PUMA and Citizen Watches."
+    },
+    {
+      "p": "I integrate front-ends with REST APIs and headless services (Contentful, Amplience, Salesforce Commerce Cloud), write clean, well-tested code and work closely with designers and other developers. I use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships."
+    }
+  ],
+  "skills": [
+    "React | Next",
+    "VueJS | Nuxt",
+    "E-Commerce",
+    "Restful APIs",
+    "Composable/Headless Commerce",
+    "Contentful CMS"
+  ],
+  "cover": {
+    "greeting": "Lungelo",
+    "subject": "Full Stack React.js Engineer (Richemont), freelance",
+    "paragraphs": [
+      "I'm applying for the Full Stack React.js Engineer freelance contract. I'm based in Spain and have spent 15+ years building e-commerce front-ends, with both React and Vue in production, so both halves of your stack are familiar ground.",
+      "Most recently I was Technical Architect at Citizen Watches, where I helped lay out the integration between a React front-end, Salesforce Commerce Cloud and Contentful. Before that I led front-end work for Vans, The North Face, PUMA and Columbia at Astound Digital, in React and Vue/Nuxt. Earlier full-stack roles at Funda and NineMSN mean I have worked on both sides of an API.",
+      "My CV is attached, and I'd welcome a call to talk through the role."
+    ]
+  }
+}

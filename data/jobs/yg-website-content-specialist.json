@@ -1,0 +1,157 @@
+{
+ "extends": "fe",
+ "title": "Sam Garg - Website and Content Specialist",
+ "headline": "Website and Content Specialist — Content-Managed Websites, CMS, HTML/CSS, SEO",
+ "summary": [
+  {
+   "p": "Website developer with 15+ years building and maintaining content-managed websites: online shops for brands such as Citizen Watches, Vans and The North Face, and my own sites in surf, travel and art. I work hands-on with HTML, CSS and JavaScript and with content management systems (Contentful, CoreMedia, Amplience, Umbraco), and I structure content so editors can manage pages easily."
+  },
+  {
+   "p": "I run my own websites end to end. For Surf Garage I built the whole online presence alone (website, content and SEO) and reached #1 on Google with no paid advertising. I work independently and with remote teams."
+  }
+ ],
+ "skills": [
+  "Content-managed websites",
+  "CMS (Contentful, CoreMedia, Amplience, Umbraco)",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Website content and SEO",
+  "Accessibility",
+  "Responsive design",
+  "Vue.js",
+  "Nuxt",
+  "React",
+  "E-commerce websites"
+ ],
+ "experience": [
+  {
+   "company": "Surf Garage, Salty Lens & Lisbon Surf Safari",
+   "role": "Founder | Website Owner and Developer",
+   "bullets": [
+    "Founded <a href=\"https://surfgarage.es\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Surf Garage</a>, the first self-service surfboard storage in Las Palmas: profitable within six months and #1 on Google with no paid advertising. Built the whole online presence myself (website, branding, content, SEO), with recurring Stripe subscriptions.",
+    "Built and ran <a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Salty Lens</a>, an online shop for surf and sea-inspired art (my photography plus other artists), single-handedly on Nuxt 3 / Vue.js with a CMS-driven catalogue, Stripe checkout, bilingual pages and SEO.",
+    "Launched <a href=\"https://lisbonsurfsafari.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Lisbon Surf Safari</a>, a guided surf trip service for travellers in Lisbon, with a Shopify-based booking and checkout flow and WhatsApp enquiries.",
+    "Earlier freelance front-end and e-commerce developer for startups and small businesses."
+   ],
+   "dates": "Own businesses &nbsp;·&nbsp; 2022 – present"
+  },
+  {
+   "company": "Citizen Watches",
+   "role": "CMS / FE Technical Architect",
+   "dates": "Contract &nbsp;·&nbsp; Dec 2025 – Jan 2026",
+   "bullets": [
+    "Led the move of <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> to a new platform, with its content now managed in Contentful CMS.",
+    "Designed the content structure in the CMS and laid out how the website, the shop platform and the CMS work together."
+   ]
+  },
+  {
+   "company": "Astound Digital",
+   "url": "https://astoundcommerce.com",
+   "role": "Technical Architect | Front-End Lead",
+   "dates": "Employment &nbsp;·&nbsp; Apr 2017 – May 2025",
+   "split": true,
+   "bullets": [
+    "Technical Architect and developer on online shops for Columbia Sportswear, Zermatt Matterhorn Tourism, and Vans and The North Face.",
+    "Set up the content structure in the content management systems behind these sites (Contentful, Amplience, CoreMedia) and defined how it feeds the page components that teams then built.",
+    "Led site migrations: Vans and The North Face (2 sites, 4 locales) and Zermatt (WordPress to Amplience CMS, Mar – Nov 2024).",
+    "Added cookie consent and EU GDPR compliance, and built accessible pages."
+   ]
+  },
+  {
+   "company": "Generous",
+   "role": "Front End Engineer | Front-End Architecture",
+   "bullets": [
+    "Built the front end for an AI-assisted agentic gifting platform and helped shape its front-end architecture.",
+    "Shipped the AI chat interface, calendar views and new features using AI-assisted ('vibe coding') workflows to move fast.",
+    "Built accessible interfaces for the web app."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2025 – Dec 2025"
+  },
+  {
+   "company": "Bestseller",
+   "url": "http://bestseller.com",
+   "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Delivered front-end for 19 brands (including Jack &amp; Jones, Vero Moda, Only) across 3,000+ stores in 70 countries, on Salesforce Commerce Cloud (Demandware).",
+    "Led the Vero Moda website redesign and contributed to &quot;Next Generation User Journey&quot;, a full front-end rebuild of all brand sites using modern web components and TDD.",
+    "Built accessible front ends across the brand sites."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Apr 2015 – Sep 2015"
+  },
+  {
+   "company": "DigitasLBi (Lostboys)",
+   "url": "http://www.digitaslbi.com/nl/",
+   "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others) in a fast-paced agency environment.",
+    "Built promotional campaigns for retail clients that drove up to 400% sales growth over Christmas/New Year 2015."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2014 – Mar 2015"
+  },
+  {
+   "company": "Funda",
+   "url": "http://www.funda.nl/",
+   "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Built HTML5, CSS and JS mobile web-views used across different apps and devices, for the largest online real estate company in the Netherlands (funda.nl, ~8M hits/day).",
+    "Developed and maintained the mobile website m.funda.nl.",
+    "Full stack work on a Microsoft-based stack (C#, ASP.NET MVC, WCF backend, SQL Server, Umbraco) in an Agile team."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2013 – Jun 2014"
+  },
+  {
+   "company": "NineMSN (Microsoft MSN / Channel 9)",
+   "url": "http://ninemsn.com.au",
+   "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+   "bullets": [
+    "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, the leading news portal of Australia, working in scrum teams.",
+    "Core-platforms full stack work: core CMS systems, databases and services framework; built the Gigya social platform and an internal error-logging framework handling tens of thousands of errors a minute from 80 websites.",
+    "Built online marketing campaigns for several NineMSN clients and the London Olympics 2012 Gamification Campaign, where users scored points by sharing articles and earned badges.",
+    "Organised company-wide Hack Days (Hackathons) for 100+ developers, designers and data analysts."
+   ],
+   "dates": "Employment &nbsp;·&nbsp; Aug 2010 – Jun 2013"
+  }
+ ],
+ "cover": {
+  "greeting": "YG Holdings team",
+  "subject": "Website and Content Specialist (Concrete CMS)",
+  "paragraphs": [
+   "I'd like to apply for the Website and Content Specialist role. For more than 15 years I have built and maintained content-managed websites, from online shops for brands like Citizen Watches, Vans and The North Face to my own sites, and I'm comfortable both writing and structuring content and working in HTML and CSS.",
+   "At Astound Digital and Citizen Watches I designed the content structure in systems such as Contentful, Amplience and CoreMedia so that editors could manage pages easily, and I worked on site migrations. On my own I built and run Salty Lens, Surf Garage and Lisbon Surf Safari, handling content, SEO and day-to-day updates myself. I'm happy to share these as website examples.",
+   "Concrete CMS and municipal websites would be new to me. I live in Lisbon and work remotely, and I'd like to talk through the occasional in-person meetings in Connecticut. CV attached."
+  ]
+ },
+ "education": [
+  {
+   "title": "Contentful CMS Developer and Content Modeling Course",
+   "org": "Contentful",
+   "date": "Dec 2026"
+  },
+  {
+   "title": "Amplience Partner Foundations and FE Developer Training",
+   "org": "Amplience",
+   "date": "Mar 2024"
+  },
+  {
+   "title": "Salesforce Certified B2C Commerce Developer",
+   "org": "Salesforce",
+   "date": "Jun 2022"
+  },
+  {
+   "title": "CoreMedia Certified Front End Developer",
+   "org": "CoreMedia",
+   "date": "Jun 2020"
+  },
+  {
+   "title": "Agile Project Management",
+   "org": "Agile Australia",
+   "date": "2013"
+  },
+  {
+   "title": "Bachelor of Engineering, Software",
+   "org": "University of Technology, Sydney",
+   "date": "2003 – 2007"
+  }
+ ]
+}

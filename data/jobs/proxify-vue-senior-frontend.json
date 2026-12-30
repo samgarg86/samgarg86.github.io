@@ -1,0 +1,31 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Senior Frontend Developer (Vue.js)",
+  "headline": "Senior Frontend Developer \u2014 Vue.js / Nuxt, React, Front-End Architecture",
+  "summary": [
+    {
+      "p": "Senior frontend developer and front-end architect with 15+ years building production Vue.js/Nuxt and React/Next.js applications. Experience designing front-end architecture and integrations for brands like Citizen Watches, Zermatt Matterhorn Tourism, Vans, The North Face and PUMA."
+    },
+    {
+      "p": "Comfortable being the technical anchor for a client's front-end team: architecture calls, component code quality and performance. I use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships. I also build and maintain my own Nuxt 3 site (<a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">saltylens.art</a>)."
+    }
+  ],
+  "skills": [
+    "Vue.js | Nuxt",
+    "React | Next.js",
+    "JavaScript",
+    "E-Commerce",
+    "REST APIs",
+    "Headless CMS | Contentful",
+    "AI-assisted development (Claude Code)"
+  ],
+  "cover": {
+    "greeting": "Proxify team",
+    "subject": "Senior Frontend Developer (Vue.js), remote contract",
+    "paragraphs": [
+      "Senior frontend contractor here: 15+ years, Vue/Nuxt and React in production, and used to being the person a client team leans on for architecture calls.",
+      "You describe a core frontend architect who cares about performance and a solid component library. I've designed front-end architecture for Citizen Watches and Zermatt Matterhorn Tourism, built Vue storefronts at Astound and my own Nuxt 3 site (saltylens.art), and use Claude Code to move faster while reviewing every diff myself.",
+      "I split my time between Portugal and Mexico and work on a B2B basis. CV attached; happy to jump on a call."
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "html": "index.html",
+  "pdf": "Resume-SamGarg.pdf",
+  "title": "Sam Garg Resume",
+  "description": "Sam Garg Resume - Composable Commerce & CMS Architect — React/Vue, AI-Accelerated Delivery",
+  "keywords": "Resume, Sam, Garg, Sam Garg, Sam Garg CV, Sam Garg Resume, Front End Developer, E-commerce developer, Freelance web developer",
+  "headline": "Composable Commerce &amp; CMS Architect — React/Vue, AI-Accelerated Delivery",
+  "linkedin": {
+    "url": "https://www.linkedin.com/in/gargsam/",
+    "text": "linkedin.com/in/gargsam"
+  },
+  "email": "samgarg86@gmail.com",
+  "compact": false,
+  "summary": [
+    {
+      "p": "Thinking about going composable, but not sure it's worth the cost and complexity? Already committed to a CMS but need someone to design content models your authors will actually enjoy?"
+    },
+    {
+      "p": "15+ years as an architect and hands-on developer on e-commerce projects for brands like Vans, The North Face, PUMA, Zermatt Matterhorn Tourism and Citizen Watches, across e-comm platforms, headless CMS (Contentful, Amplience) and React/Vue front-ends talking to them via APIs."
+    },
+    {
+      "h": "Architecture &amp; Strategy"
+    },
+    {
+      "p": "Weighing composable vs your platform's built-in tools? I can help you evaluate whether it's worth it for your size and budget, not just implement whatever's trendy. That includes practical calls about where to store images, what actually belongs in a headless CMS vs your e-comm platform, and what a React/Next.js layer really costs to build and maintain."
+    },
+    {
+      "h": "CMS Content Modelling"
+    },
+    {
+      "p": "If the architecture is set and you need schemas designed: powerful enough for what marketing needs, simple enough that authors don't need a manual. Feature-rich under the hood, intuitive on the surface - not a cockpit of 1,000 buttons."
+    },
+    {
+      "h": "Hands-on Delivery"
+    },
+    {
+      "p": "I still write, review and ship code myself. I use Claude Code and sub-agents to move fast, review, test and enforce standards across codebases. I personally verify what actually ships to production: architecture decisions, performance impact and coding standards."
+    }
+  ],
+  "skills": [
+    "Composable | Headless commerce",
+    "Contentful | CoreMedia | Amplience",
+    "Salesforce Commerce Cloud (SFCC) | Shopify",
+    "Cloudinary (DAM)",
+    "CMS migrations | Replatforming",
+    "Content modelling | Schemas",
+    "CMS-to-component mapping",
+    "APIs | Integrations",
+    "React | Next.js | TypeScript",
+    "Vue.js | Nuxt",
+    "AI-assisted development (Claude Code)"
+  ],
+  "experience": [
+    {
+      "company": "Citizen Watches",
+      "role": "CMS / FE Technical Architect",
+      "dates": "Contract &nbsp;·&nbsp; Dec 2025 – Feb 2026",
+      "bullets": [
+        "Led the migration of citizenwatch.com from legacy SFCC SiteGenesis with no CMS to a composable SFCC stack with a React front end and Contentful CMS.",
+        "Designed the Contentful content models and schema for <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a>, keeping them simple for authors: each content type is a full-width section, with variants instead of separate types.",
+        "Ran requirements workshops with the client to consolidate banners, carousels and animations into shared components with simple editor variants, cutting scope while keeping the launch date.",
+        "Laid out the foundations of the integration between the React front end (PWA Kit), SFCC and Contentful."
+      ]
+    },
+    {
+      "company": "Generous",
+      "role": "Front End Lead",
+      "dates": "Contract &nbsp;·&nbsp; Jul 2025 – Dec 2025",
+      "bullets": [
+        "Built the React/Next.js front end for an AI-assisted agentic gifting platform and helped shape its front-end architecture.",
+        "Shipped the AI chat interface, calendar views and new features using AI-assisted ('vibe coding') workflows to move fast."
+      ]
+    },
+    {
+      "company": "Astound Digital",
+      "url": "https://astoundcommerce.com",
+      "role": "Technical Architect (Front End | CMS | Composable Commerce)",
+      "dates": "Employment &nbsp;·&nbsp; Apr 2017 – May 2025",
+      "bullets": [
+        "Front-end lead for Vans and The North Face (VF Corp), leading a team of 6–10 front-end developers: led the migration from AEM to CoreMedia with a Vue.js/Nuxt composable stack, 2 sites, 4 locales (2019 – 2021).",
+        "Technical Architect on Zermatt Matterhorn Tourism (zermatt.swiss): led the migration from WordPress to Amplience CMS, Salesforce and Vue/Nuxt 3 (Mar 2024 – Nov 2024).",
+        "Technical Architect and hands-on developer on Columbia Sportswear's composable commerce project: React PWA Kit, Contentful CMS and SFCC.",
+        "Defined and helped build Astound's React/Vue.js composable reference app, adopted by Astound project teams for all new e-commerce builds from 2024 onwards, including CMS content models (Contentful, Amplience) mapped to front-end components.",
+        "Ran performance audits on slow headless storefronts: introduced a thin API layer to trim SFCC and CMS payloads, caching for high-traffic pages, and better hydration strategies, improving Core Web Vitals.",
+        "Set up the quality gates (linting, tests, CI checks in GitHub and Bitbucket) every pull request had to pass."
+      ],
+      "split": true
+    },
+    {
+      "company": "Bestseller",
+      "url": "http://bestseller.com",
+      "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+      "dates": "Contract &nbsp;·&nbsp; Apr 2015 – Sep 2015",
+      "bullets": [
+        "Front-end developer on &quot;Next Generation User Journey&quot;, a full front-end rebuild of all 19 brand sites (including Jack &amp; Jones, Vero Moda, Only) across 3,000+ stores in 70 countries, on Salesforce Commerce Cloud (Demandware), using modern web components and TDD."
+      ]
+    },
+    {
+      "company": "DigitasLBi (Lostboys)",
+      "url": "http://www.digitaslbi.com/nl/",
+      "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+      "dates": "Contract &nbsp;·&nbsp; Jul 2014 – Mar 2015",
+      "bullets": [
+        "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others) in a fast-paced agency environment."
+      ]
+    },
+    {
+      "company": "Funda",
+      "url": "http://www.funda.nl/",
+      "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+      "dates": "Contract &nbsp;·&nbsp; Jul 2013 – Jun 2014",
+      "bullets": [
+        "Full stack work on a Microsoft-based stack (C#, ASP.NET MVC, WCF backend, SQL Server, Umbraco CMS) in an Agile team."
+      ]
+    },
+    {
+      "company": "NineMSN (Microsoft MSN / Channel 9)",
+      "url": "http://ninemsn.com.au",
+      "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+      "dates": "Employment &nbsp;·&nbsp; Aug 2010 – Jun 2013",
+      "bullets": [
+        "Full stack lead developer on Australia's leading news portal and core CMS platforms, leading stand-ups and mentoring developers in scrum teams."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Contentful CMS Developer and Content Modeling Course",
+      "org": "Contentful",
+      "date": "Dec 2026"
+    },
+    {
+      "title": "Amplience Partner Foundations and FE Developer Training",
+      "org": "Amplience",
+      "date": "Mar 2024"
+    },
+    {
+      "title": "Salesforce Certified B2C Commerce Developer",
+      "org": "Salesforce",
+      "date": "Jun 2022"
+    },
+    {
+      "title": "CoreMedia Certified Front End Developer",
+      "org": "CoreMedia",
+      "date": "Jun 2020"
+    },
+    {
+      "title": "Agile Project Management",
+      "org": "Agile Australia",
+      "date": "2013"
+    },
+    {
+      "title": "Bachelor of Engineering, Software",
+      "org": "University of Technology, Sydney",
+      "date": "2003 – 2007"
+    }
+  ]
+}

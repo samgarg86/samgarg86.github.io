@@ -1,0 +1,151 @@
+{
+ "extends": "technical-architect",
+ "title": "Sam Garg - Web Platforms Engineer",
+ "headline": "Web Platforms Engineer — Enterprise CMS / DXP, Front-End Architecture, Integrations",
+ "summary": [
+  {
+   "p": "Technical architect and front-end lead with 15+ years delivering enterprise websites on CMS and digital experience platforms (CoreMedia, Contentful, Amplience) for global brands including Vans, The North Face, Citizen Watches and Zermatt Matterhorn Tourism. Certified CoreMedia Front End Developer."
+  },
+  {
+   "p": "Guides delivery teams on platform capabilities, reusable components and implementation patterns, and connects CMS platforms with e-commerce back ends and APIs. Hands-on with CI/CD (GitHub, Bitbucket), GDPR cookie consent, accessibility and site migrations. I use Claude Code daily and review every diff myself."
+  }
+ ],
+ "skills": [
+  "Enterprise CMS | DXP",
+  "CoreMedia | Contentful | Amplience",
+  "Web architecture | APIs | Integrations",
+  "Site migrations",
+  "CI/CD (GitHub, Bitbucket)",
+  "Vue.js | Nuxt | React | Next.js",
+  "GDPR | Cookie consent | Accessibility",
+  "Reusable components | Implementation patterns",
+  "Performance",
+  "Responsive design",
+  "AI-assisted development (Claude Code)"
+ ],
+ "experience": [
+  {
+   "company": "Citizen Watches",
+   "role": "CMS / FE Technical Architect",
+   "bullets": [
+    "Led the migration of citizenwatch.com from legacy SFCC SiteGenesis with no CMS to a composable SFCC stack with a React front end and Contentful CMS.",
+    "Designed the Contentful CMS schema and content models for <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> on Salesforce Commerce Cloud (SFCC).",
+    "Laid out the foundations of the integration between the React front end (PWA Kit), SFCC and Contentful."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Dec 2025 – Jan 2026"
+  },
+  {
+   "company": "Generous",
+   "role": "Front End Engineer | Front-End Architecture",
+   "bullets": [
+    "Built the front end for an AI-assisted agentic gifting platform and helped shape its front-end architecture.",
+    "Shipped the AI chat interface, calendar views and new features using AI-assisted ('vibe coding') workflows to move fast.",
+    "Built accessible interfaces for the web app."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2025 – Dec 2025"
+  },
+  {
+   "company": "Astound Digital",
+   "url": "https://astoundcommerce.com",
+   "role": "CMS Technical Architect | Tech Lead (CoreMedia, Contentful, Amplience)",
+   "bullets": [
+    "Technical Architect and hands-on developer on Columbia Sportswear's composable commerce project: React PWA Kit, Contentful CMS and SFCC.",
+    "Technical Architect on Zermatt Matterhorn Tourism (zermatt.swiss): led the migration from WordPress to Amplience CMS, Salesforce and Vue/Nuxt 3 (Mar 2024 – Nov 2024).",
+    "Front-end lead for Vans and The North Face (VF Corp): led the migration from AEM to CoreMedia with a Vue.js/Nuxt composable stack, 2 sites, 4 locales (2019 – 2021).",
+    "Earlier built and supported global storefronts for PUMA and Nixon.",
+    "Defined and helped build Astound's React/Vue.js composable reference app, adopted by Astound project teams for all new e-commerce builds, from 2024 onwards.",
+    "Built CMS content models (Contentful, Amplience) and defined how they map to front-end components, which Astound development teams then used as the basis for building their front-end components.",
+    "Set folder and naming conventions and a shared component library (product tile, product page, cart, navigation, search).",
+    "Defined shared patterns for API data fetching and caching, server-side rendering and performance, with built-in accessibility and a reusable GDPR cookie consent component.",
+    "Set up the quality gates (linting, tests, CI checks in GitHub and Bitbucket) every pull request had to pass."
+   ],
+   "dates": "Employment &nbsp;·&nbsp; Apr 2017 – May 2025",
+   "split": true
+  },
+  {
+   "company": "Bestseller",
+   "url": "http://bestseller.com",
+   "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Delivered front-end for 19 brands (including Jack &amp; Jones, Vero Moda, Only) across 3,000+ stores in 70 countries, on Salesforce Commerce Cloud (Demandware).",
+    "Led the Vero Moda website redesign and contributed to &quot;Next Generation User Journey&quot;, a full front-end rebuild of all brand sites using modern web components and TDD.",
+    "Built accessible front ends across the brand sites."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Apr 2015 – Sep 2015"
+  },
+  {
+   "company": "DigitasLBi (Lostboys)",
+   "url": "http://www.digitaslbi.com/nl/",
+   "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others) in a fast-paced agency environment.",
+    "Built promotional campaigns for retail clients that drove up to 400% sales growth over Christmas/New Year 2015."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2014 – Mar 2015"
+  },
+  {
+   "company": "Funda",
+   "url": "http://www.funda.nl/",
+   "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+   "bullets": [
+    "Built HTML5, CSS and JS mobile web-views used across different apps and devices, for the largest online real estate company in the Netherlands (funda.nl, ~8M hits/day).",
+    "Developed and maintained the mobile website m.funda.nl.",
+    "Full stack work on a Microsoft-based stack (C#, ASP.NET MVC, WCF backend, SQL Server, Umbraco) in an Agile team."
+   ],
+   "dates": "Contract &nbsp;·&nbsp; Jul 2013 – Jun 2014"
+  },
+  {
+   "company": "NineMSN (Microsoft MSN / Channel 9)",
+   "url": "http://ninemsn.com.au",
+   "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+   "bullets": [
+    "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, the leading news portal of Australia, working in scrum teams.",
+    "Core-platforms full stack work: core CMS systems, databases and services framework; built the Gigya social platform and an internal error-logging framework handling tens of thousands of errors a minute from 80 websites.",
+    "Built online marketing campaigns for several NineMSN clients and the London Olympics 2012 Gamification Campaign, where users scored points by sharing articles and earned badges.",
+    "Organised company-wide Hack Days (Hackathons) for 100+ developers, designers and data analysts."
+   ],
+   "dates": "Employment &nbsp;·&nbsp; Aug 2010 – Jun 2013"
+  }
+ ],
+ "education": [
+  {
+   "title": "Contentful CMS Developer and Content Modeling Course",
+   "org": "Contentful",
+   "date": "Dec 2026"
+  },
+  {
+   "title": "Amplience Partner Foundations and FE Developer Training",
+   "org": "Amplience",
+   "date": "Mar 2024"
+  },
+  {
+   "title": "Salesforce Certified B2C Commerce Developer",
+   "org": "Salesforce",
+   "date": "Jun 2022"
+  },
+  {
+   "title": "CoreMedia Certified Front End Developer",
+   "org": "CoreMedia",
+   "date": "Jun 2020"
+  },
+  {
+   "title": "Agile Project Management",
+   "org": "Agile Australia",
+   "date": "2013"
+  },
+  {
+   "title": "Bachelor of Engineering, Software",
+   "org": "University of Technology, Sydney",
+   "date": "2003 – 2007"
+  }
+ ],
+ "cover": {
+  "greeting": "Newpage team",
+  "subject": "Front End Developer (Web Platforms Engineer)",
+  "paragraphs": [
+   "I'd like to apply for the Web Platforms Engineer contract. For 15+ years I've delivered enterprise websites on CMS platforms for global brands, mostly as technical architect or front-end lead, helping delivery teams build with the platform instead of around it.",
+   "At Astound Digital I worked as CMS Technical Architect and tech lead across CoreMedia, Contentful and Amplience, and I hold the CoreMedia Front End Developer certification. I set up CI/CD pipelines in GitHub and Bitbucket, and worked on site migrations, cookie consent and EU GDPR compliance there and at Citizen Watches, where I also designed the link between the CMS, the shop platform and the React front end. Accessibility has been part of my front-end work at Bestseller, Astound and Generous, and I enjoy writing the reusable patterns and guidance that make the next team's work faster.",
+   "To be clear about gaps: I haven't worked with Adobe Franklin, Web Builder, SmartCapture or Spektral, and I haven't worked in pharma, so those would be new to me. I'm based in Lisbon, work in the European time zone and am used to B2B contracts. CV attached, happy to talk any time."
+  ]
+ }
+}

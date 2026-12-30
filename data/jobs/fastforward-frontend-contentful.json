@@ -1,0 +1,31 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg — Senior Front-End Engineer",
+  "headline": "Senior Front-End Engineer — React/Next.js &amp; Contentful",
+  "summary": [
+    {
+      "p": "Senior front-end engineer with 15+ years building production React/Next.js and Vue/Nuxt applications. I designed the Contentful content models and schemas for citizenwatch.com and helped lay out the integration between its React front-end, Salesforce Commerce Cloud and Contentful."
+    },
+    {
+      "p": "I've worked as technical architect and front-end lead on enterprise e-commerce for brands like Vans, The North Face, PUMA and Citizen Watches. I write clean, well-tested, maintainable code and enjoy working closely with designers, back-end developers and clients. I use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships."
+    }
+  ],
+  "skills": [
+    "React | Next",
+    "Contentful CMS",
+    "VueJS | Nuxt",
+    "Restful APIs",
+    "E-Commerce",
+    "Composable/Headless Commerce",
+    "Content Management Systems"
+  ],
+  "cover": {
+    "greeting": "FastForward hiring team",
+    "subject": "Senior Frontend Engineer (Next.js, Contentful)",
+    "paragraphs": [
+      "I'm applying for the Senior Frontend Engineer role building a Next.js and Contentful application. Contentful with a React front-end is the combination I know best: at Citizen Watches I designed the content models and schemas and helped lay out how the React front-end, Salesforce Commerce Cloud and Contentful fit together.",
+      "Before that, as Technical Architect and front-end lead at Astound Digital, I led storefront development for brands including Vans, The North Face, PUMA and Columbia Sportswear, and I'm used to joining client meetings and architecture discussions. I also use Claude Code and sub-agents day to day, reviewing every diff myself before it ships.",
+      "I spend part of the year in Mexico and would be glad to talk about how the role is set up. I'm happy to walk through any of this on a call."
+    ]
+  }
+}

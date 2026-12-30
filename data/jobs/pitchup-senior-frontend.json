@@ -1,0 +1,133 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Senior Frontend Engineer (Vue.js / Nuxt.js)",
+  "headline": "Senior Frontend Engineer \u2014 Vue.js / Nuxt.js, TypeScript, Booking &amp; E-commerce Front Ends",
+  "summary": [
+    {
+      "p": "Senior frontend engineer with 15+ years building Vue.js/Nuxt and React sites, from global online shops to a ski-resort booking platform (Zermatt Matterhorn, Vue/Nuxt 3) where lifts, hotels and restaurants are booked in one place. Owns front-end architecture, quality and performance."
+    },
+    {
+      "p": "I also build and run my own travel and e-commerce sites on Nuxt 3 and Shopify, including <a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">saltylens.art</a> and <a href=\"https://lisbonsurfsafari.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">lisbonsurfsafari.com</a>. I use Claude Code daily and review every diff myself."
+    }
+  ],
+  "skills": [
+    "Vue.js | Nuxt",
+    "JavaScript | TypeScript",
+    "HTML5 | CSS3 | Responsive design",
+    "Front-end architecture",
+    "Booking &amp; checkout journeys",
+    "REST APIs | CMS (Contentful)",
+    "React | Next.js"
+  ],
+  "cover": {
+    "greeting": "Pitchup team",
+    "subject": "Senior Frontend Engineer (Remote UK)",
+    "paragraphs": [
+      "I'd like to apply for the Senior Frontend Engineer role. Pitchup is a travel booking site, and the closest thing to my day-to-day for 15+ years: Vue and Nuxt front ends where the aim is to get people from browsing to booked quickly.",
+      "At Astound Digital I was Technical Architect and developer on the Zermatt Matterhorn Tourism site (Vue/Nuxt 3), where ski lifts, hotels and restaurants are all bookable from one place. I also built Vue storefronts for Vans and The North Face, and architected the front end of Citizen Watches. On my own I built a Nuxt 3 shop for my photography and a booking flow for a surf trip service in Lisbon. I'd be keen to dig into BFFs and micro-frontends with your team; at Bestseller I worked on a web-components rebuild with TDD.",
+      "I'm not based in the UK. I live in Lisbon, in the UK time zone, and I'm used to working on B2B contracts. I'm happy to travel to the UK as often as needed. CV attached, happy to talk any time."
+    ]
+  },
+  "experience": [
+    {
+      "company": "Astound Digital",
+      "url": "https://astoundcommerce.com",
+      "role": "Technical Architect | Front-End Lead (Vue, React)",
+      "bullets": [
+        "Technical Architect and developer on online storefronts for Zermatt Matterhorn Tourism (Vue/Nuxt 3), Timberland (Vue/Nuxt 3) and Columbia Sportswear (React), on Salesforce Commerce Cloud.",
+        "Front-end lead and developer for online shops for Vans, The North Face, PUMA, Nixon, Columbia Sportswear and Life Fitness.",
+        "Set up the content structure in the CMS tools behind these shops (Contentful, Amplience, CoreMedia).",
+        "Contributed to a reusable starter kit for React online shops and a Vue storefront."
+      ]
+    },
+    {
+      "company": "Own Ventures (Travel & E-commerce)",
+      "role": "Founder | Developer",
+      "bullets": [
+        "Founded <a href=\"https://surfgarage.es\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Surf Garage</a>, the first self-service surfboard storage in Las Palmas: profitable in six months and #1 on Google with no paid ads. Built its website, branding, content and SEO myself, with Stripe subscriptions for members.",
+        "Built <a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Salty Lens</a>, an online shop for surf and sea art (my photography plus other artists), solo on Nuxt 3 / Vue.js with a CMS, Stripe checkout, bilingual pages and SEO.",
+        "Launched <a href=\"https://lisbonsurfsafari.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">Lisbon Surf Safari</a>, guided surf trips for travellers in Lisbon, with Shopify booking and checkout and WhatsApp enquiries.",
+        "Earlier freelance front-end and online shop developer for startups and small businesses."
+      ]
+    },
+    {
+      "company": "Citizen Watches",
+      "role": "Front-End Technical Architect",
+      "bullets": [
+        "Architected the front end of the online shop <a href=\"https://citizenwatch.com\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">citizenwatch.com</a> in React, connected to Salesforce Commerce Cloud and the Contentful CMS.",
+        "Designed how the pieces fit together, and the CMS content structure."
+      ]
+    },
+    {
+      "company": "Generous",
+      "role": "Front End Engineer",
+      "bullets": [
+        "Built the front end of an agentic gifting platform and helped shape its architecture.",
+        "Shipped the AI chat interface and calendar views, using AI-assisted ('vibe coding') workflows."
+      ]
+    },
+    {
+      "company": "Bestseller",
+      "url": "http://bestseller.com",
+      "role": "Senior Front-End | E-Commerce Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built front ends for the online shops of 19 brands (Jack &amp; Jones, Vero Moda, Only), serving 3,000+ stores in 70 countries.",
+        "Led the Vero Moda redesign and a front-end rebuild of all brand sites using web components and TDD (&quot;Next Generation User Journey&quot;)."
+      ]
+    },
+    {
+      "company": "DigitasLBi (Lostboys)",
+      "url": "http://www.digitaslbi.com/nl/",
+      "role": "Front-End | E-Commerce Lead Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Led front-end development for UK/EU retail clients (Vertu Global, Scotch &amp; Soda and others).",
+        "Built promotional campaigns for retail clients that drove up to 400% sales growth over Christmas/New Year 2015."
+      ]
+    },
+    {
+      "company": "Funda",
+      "url": "http://www.funda.nl/",
+      "role": "Full Stack Web Developer &nbsp;|&nbsp; Amsterdam",
+      "bullets": [
+        "Built HTML5, CSS and JS mobile web-views for apps and devices at funda.nl, the largest real estate site in the Netherlands (~8M hits/day).",
+        "Built and maintained the mobile site m.funda.nl."
+      ]
+    },
+    {
+      "company": "NineMSN (Microsoft MSN / Channel 9)",
+      "url": "http://ninemsn.com.au",
+      "role": "Full Stack Lead Web Developer &nbsp;|&nbsp; Sydney",
+      "bullets": [
+        "Built features for <a href=\"http://news.ninemsn.com.au\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity\">news.ninemsn.com.au</a>, Australia's leading news portal, in scrum teams.",
+        "Built marketing campaigns, including the London Olympics 2012 gamification campaign (points and badges for sharing articles).",
+        "Organised company-wide Hack Days for 100+ developers, designers and analysts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Salesforce Certified B2C Commerce Developer",
+      "org": "Salesforce"
+    },
+    {
+      "title": "CoreMedia Certified Front End Developer",
+      "org": "CoreMedia"
+    },
+    {
+      "title": "Contentful CMS Developer and Content Modeling Course",
+      "org": "Contentful"
+    },
+    {
+      "title": "Amplience Partner Foundations and FE Developer Training",
+      "org": "Amplience"
+    },
+    {
+      "title": "Bachelor of Engineering, Software",
+      "org": "University of Technology, Sydney"
+    },
+    {
+      "title": "Agile Project Management",
+      "org": "Agile Australia"
+    }
+  ]
+}

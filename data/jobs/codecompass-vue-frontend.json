@@ -1,0 +1,31 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - Frontend Developer (Vue.js)",
+  "headline": "Frontend Developer \u2014 Vue.js / Nuxt, React, E-Commerce",
+  "summary": [
+    {
+      "p": "Frontend developer with 15+ years building production Vue.js/Nuxt and React/Next.js applications. Strong background in e-commerce front-ends, headless CMS integrations (Contentful, Amplience) and front-end architecture, gained on enterprise projects for brands like Vans, The North Face, PUMA and Citizen Watches."
+    },
+    {
+      "p": "I care about performance, maintainable component code and clear architecture decisions. I use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships. I also build and maintain my own Nuxt 3 site end-to-end (<a href=\"https://saltylens.art\" target=\"_blank\" class=\"text-black hover:opacity-70 transition-opacity underline\">saltylens.art</a>)."
+    }
+  ],
+  "skills": [
+    "Vue.js | Nuxt",
+    "React | Next.js",
+    "JavaScript",
+    "E-Commerce",
+    "REST APIs",
+    "Headless CMS | Contentful",
+    "AI-assisted development (Claude Code)"
+  ],
+  "cover": {
+    "greeting": "Danny",
+    "subject": "Frontend Developer (Vue.js / TypeScript), Munich remote",
+    "paragraphs": [
+      "Vue, Nuxt and 15+ years of front-end work, mostly on e-commerce sites where page speed and clean architecture show up directly in revenue. I'd be glad to help your client's team get more out of both.",
+      "You mention architecture decisions, performance and AI coding agents. That's where I'm useful: I've architected front-ends for Citizen Watches and Zermatt Matterhorn Tourism, built storefronts for Vans and The North Face, run my own Nuxt 3 site end to end, and use Claude Code with sub-agents every day, reviewing every diff before it ships.",
+      "I split my time between Portugal and Mexico, keep European hours, and work on a B2B contractor basis, so I'm happy to talk through whichever setup suits the client. CV attached."
+    ]
+  }
+}

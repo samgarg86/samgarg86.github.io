@@ -1,2 +1,5 @@
-
 node_modules/
+applications/
+_to_delete/
+Claude outputs/
+.DS_Store

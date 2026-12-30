@@ -1,0 +1,32 @@
+{
+  "extends": "fe",
+  "title": "Sam Garg - UI Developer (React & Next.js)",
+  "headline": "UI Developer \u2014 React / Next.js, E-Commerce Front-Ends",
+  "summary": [
+    {
+      "p": "UI developer with 15+ years building production React/Next.js and Vue/Nuxt applications. Deep e-commerce front-end experience, including React PWA Kit storefronts on Salesforce Commerce Cloud with Contentful, for brands like Vans, The North Face, PUMA and Citizen Watches."
+    },
+    {
+      "p": "I build responsive, reusable UI components and integrate front-ends with REST APIs and headless services. I write clean, well-tested code, and use Claude Code and sub-agents to move fast, reviewing every diff myself before it ships."
+    }
+  ],
+  "skills": [
+    "React | Next.js",
+    "JavaScript",
+    "E-Commerce UI",
+    "REST APIs",
+    "SSR (PWA Kit, Nuxt)",
+    "Headless CMS | Contentful",
+    "Salesforce Commerce Cloud",
+    "VueJS | Nuxt"
+  ],
+  "cover": {
+    "greeting": "hiring team",
+    "subject": "UI Developer \u2013 React & Next.js, 12+ month contract (remote)",
+    "paragraphs": [
+      "Quick heads-up: I'm based between Portugal and Mexico, not in the US. I'm used to working with US and Canadian clients on a B2B basis and happy to work your time zone if you're open to it.",
+      "On the build side: 15+ years of e-commerce front-ends in React and Vue, including React PWA Kit with Salesforce Commerce Cloud and Contentful for Citizen Watches, and storefronts for Vans, The North Face and PUMA. For commerce UI I focus on what moves revenue: fast pages, reusable components and layouts the team can extend without a developer. Next.js App Router specifically would be new to me; SSR and component architecture are not.",
+      "My rate is $80/hour, which is probably well below what a US-based senior would cost you. CV attached."
+    ]
+  }
+}
