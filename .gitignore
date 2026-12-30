@@ -1,2 +1,6 @@
-
 node_modules/
+applications/
+data/jobs/
+_to_delete/
+Claude outputs/
+.DS_Store
