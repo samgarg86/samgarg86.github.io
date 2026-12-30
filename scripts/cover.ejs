@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sam Garg - Cover Letter</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/htm6ynp.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Lato', 'Georgia', 'serif'] }, maxWidth: { resume: '900px' } } } }
+    </script>
+    <style type="text/tailwindcss">
+        .font-din { font-family: din-condensed, sans-serif; font-weight: 400; font-style: normal; }
+        .contact-link { color: #999; text-decoration: none; border-bottom: 1px dotted #999; }
+        @media print {
+            body { background: white !important; }
+            #letter { box-shadow: none; margin: 0; width: 1024px; padding: 0; font-size: 16px; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-base">
+<article id="letter" class="max-w-resume mx-auto px-5 py-5 sm:px-16 sm:py-16 bg-white relative text-gray-900">
+
+    <header class="flex justify-between items-center border-b border-gray-400 mb-10">
+        <h1 class="font-bold mr-4 mb-4 leading-tight">
+            <span class="block text-4xl sm:text-5xl">Sam Garg</span>
+            <span class="block text-sm font-normal text-gray-500 mt-1"><%- headline %></span>
+        </h1>
+        <address class="not-italic text-right text-sm sm:text-base shrink-0">
+            <div class="mb-1"><a href="<%= linkedin.url %>" class="contact-link"><%= linkedin.text %></a></div>
+            <div><a href="mailto:<%= email %>" class="contact-link"><%= email %></a></div>
+        </address>
+    </header>
+
+    <p class="text-gray-500 mb-6"><%= date %></p>
+    <h2 class="font-din uppercase text-2xl mb-6"><%- cover.subject %></h2>
+
+    <p class="mb-5">Dear <%= cover.greeting %>,</p>
+<% for (const p of cover.paragraphs) { %>
+    <p class="mb-5 text-justify leading-relaxed"><%- p %></p>
+<% } %>
+    <p class="mt-8 mb-1">Best regards,</p>
+    <p class="font-bold">Sam Garg</p>
+</article>
+</body>
+</html>

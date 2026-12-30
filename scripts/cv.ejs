@@ -76,6 +76,9 @@
                 font-size: 16px;
             }
             .no-print { display: none !important; }
+            /* keep each job / certificate together on one page */
+            .mb-5 { break-inside: avoid; }
+            .mb-5.allow-split { break-inside: auto; }
             .skill-tag {
                 background: transparent;
                 border: 1px solid;
@@ -128,19 +131,21 @@
     <section class="w-full mb-12">
         <h2 class="font-din uppercase text-3xl mt-5 mb-4">Work Experience</h2>
 <% for (const x of experience) { %>
-        <div class="mb-5 leading-normal">
-            <header class="font-din uppercase">
+        <div class="mb-5 leading-normal<%= x.split ? ' allow-split' : '' %>">
+            <header class="font-din uppercase" style="break-after: avoid;">
                 <div class="text-xl font-bold">
 <% if (x.url) { %>                    <a href="<%= x.url %>" target="_blank" class="text-black no-underline hover:opacity-70 transition-opacity"><%= x.company %></a>
 <% } else { %>                    <%= x.company %>
 <% } %>
                 </div>
-                <div class="text-lg text-gray-400 font-normal"><%- x.role %></div>
-            </header>
+                <div class="text-lg text-gray-600 font-normal"><%- x.role %></div>
+<% if (x.dates) { %>                <div class="text-base text-gray-400 font-normal tracking-wide"><%- x.dates %></div>
+<% } %>            </header>
             <div class="pt-1.5 text-sm">
 <% if (x.intro) { %>                <p class="mb-4"><%- x.intro %></p>
 <% } %>
-<% if (x.bullets) { %>                <ul class="pl-4 list-disc space-y-1">
+<% if (x.bullets && x.bullets.length === 1) { %>                <p><%- x.bullets[0] %></p>
+<% } else if (x.bullets) { %>                <ul class="pl-4 list-disc space-y-1">
 <% for (const b of x.bullets) { %>                    <li><%- b %></li>
 <% } %>                </ul>
 <% } %>
@@ -154,9 +159,9 @@
     <section class="w-full">
         <h2 class="font-din uppercase text-3xl mt-5 mb-4">Education &amp; Certifications</h2>
 <% for (const e of education) { %>
-        <div class="mb-5 leading-normal font-din uppercase">
+        <div class="mb-1 leading-snug font-din uppercase">
             <div class="text-xl font-bold"><%- e.title %></div>
-            <div class="text-lg text-gray-400 font-normal"><%- e.org %></div>
+            <div class="text-lg text-gray-600 font-normal"><%- e.org %><% if (e.date) { %><span class="text-base text-gray-400 tracking-wide"> &nbsp;·&nbsp; <%- e.date %></span><% } %></div>
         </div>
 <% } %>
     </section>
